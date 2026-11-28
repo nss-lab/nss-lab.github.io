@@ -3,6 +3,10 @@
 # Add a paper by copying a block under the right year.
 - year: "2027"
   papers:
+    - venue: "TKDE"
+      title: "Exploring the Familiar Taste of Toxicity: A Causal Influence Analysis of Toxic Comments on Internet Forums"
+      authors: "Kwanwoo Kim, Jian Cui, Minkyoo Song, Seungwon Shin"
+      info: "IEEE Transactions on Knowledge and Data Engineering (TKDE), 2027 (To appear)"
     - venue: "HPCA"
       title: "PRISM: Closing the ISA Semantic Gap for Match-Action Processing on SmartNIC Cores"
       authors: "Ziho Shin, Seungwon Shin, Myoungsung You"
