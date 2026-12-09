@@ -3,6 +3,10 @@
 # Add a paper by copying a block under the right year.
 - year: "2027"
   papers:
+    - venue: "NDSS"
+      title: "Graphs Don't Stay Secret: Practical Subgraph Reconstruction Attacks on Defended Graph RAG"
+      authors: "Minkyoo Song, Jaehan Kim, Myungchul Kang, Hanna Kim, Seungwon Shin, Sooel Son"
+      info: "The Network and Distributed System Security Symposium (NDSS), 2027 (To appear)"
     - venue: "TKDE"
       title: "Exploring the Familiar Taste of Toxicity: A Causal Influence Analysis of Toxic Comments on Internet Forums"
       authors: "Kwanwoo Kim, Jian Cui, Minkyoo Song, Seungwon Shin"
