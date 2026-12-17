@@ -1,6 +1,9 @@
 # Homepage news feed (most recent first). To add an item, copy a block to the top.
 # Fields: date (free text), title, venue (optional), link (optional URL).
 - date: December 2026
+  title: "ARGORA: Orchestrated Argumentation with Counterfactual Diagnostics for Multi-LLM Consensus"
+  venue: Accepted to ICLR 2027
+- date: December 2026
   title: "Graphs Don't Stay Secret: Practical Subgraph Reconstruction Attacks on Defended Graph RAG"
   venue: Accepted to NDSS 2027
 - date: November 2026

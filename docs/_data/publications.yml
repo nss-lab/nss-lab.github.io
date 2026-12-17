@@ -3,6 +3,10 @@
 # Add a paper by copying a block under the right year.
 - year: "2027"
   papers:
+    - venue: "ICLR"
+      title: "ARGORA: Orchestrated Argumentation with Counterfactual Diagnostics for Multi-LLM Consensus"
+      authors: "Youngjin Jin, Hanna Kim, Kwanwoo Kim, Chanhee Lee, Seungwon Shin"
+      info: "International Conference on Learning Representations (ICLR), 2027 (To appear)"
     - venue: "NDSS"
       title: "Graphs Don't Stay Secret: Practical Subgraph Reconstruction Attacks on Defended Graph RAG"
       authors: "Minkyoo Song, Jaehan Kim, Myungchul Kang, Hanna Kim, Seungwon Shin, Sooel Son"
